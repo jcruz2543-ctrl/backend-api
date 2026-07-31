@@ -1,0 +1,4 @@
+com\cruzfajardo\backend_api\controller\TicketController.class
+com\cruzfajardo\backend_api\repository\TicketRepository.class
+com\cruzfajardo\backend_api\BackendApiApplication.class
+com\cruzfajardo\backend_api\model\Ticket.class
